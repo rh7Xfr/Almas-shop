@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة الماس لتجارة إكسسوارات الهاتف | المتجر الرئيسي</title>
+    <meta name="description" content="بيع إكسسوارات الهواتف، الهواتف الجديدة والمستعملة، الرصيد والكارتات، وخدمات التصليح مع التوصيل لكل محافظات العراق.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- QR Code Library for Repair -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+</head>
+<body>
+
+    <!-- الهيدر الثابت -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="/logo.png" alt="شعار شركة الماس">
+                <span>شركة الماس</span>
+            </a>
+            
+            <form class="search-form" onsubmit="return false;">
+                <input type="text" id="searchInput" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج">
+            </form>
+
+            <div class="header-actions">
+                <a href="#" id="headerWhatsApp" class="btn-icon" aria-label="واتساب المحل">
+                    <!-- أيقونة واتساب ستضاف بالـ JS -->
+                </a>
+                <button id="cartToggle" class="btn-icon cart-trigger" aria-label="سلة المشتريات">
+                    <span id="cartCount" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- واجهة البداية (Hero Section) -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>عالم إكسسوارات وهواتف شركة الماس</h1>
+                <p>كل ما يحتاجه جهازك بأفضل الأسعار. بيع، صيانة، وتوصيل سريع لكل محافظات العراق.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn-primary">تسوّق الآن</a>
+                    <a href="#" id="heroWhatsApp" class="btn-secondary">اطلب بالواتساب</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- صورة توضيحية أو إشارة للمنتجات -->
+                <div class="svg-placeholder"></div>
+            </div>
+        </div>
+
+        <!-- شريط الثقة -->
+        <div class="trust-bar">
+            <div class="container trust-items">
+                <span>ضمان التصليح</span>
+                <span>منتجات أصلية</span>
+                <span>توصيل لكل المحافظات</span>
+                <span>الدفع عند الاستلام</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط تصفية المنتجات -->
+    <section class="filter-section container">
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">الكل</button>
+            <button class="filter-btn" data-category="accessories">إكسسوارات</button>
+            <button class="filter-btn" data-category="new-phones">هواتف جديدة</button>
+            <button class="filter-btn" data-category="used-phones">هواتف مستعملة</button>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <main class="container">
+        <section id="products" class="products-grid">
+            <!-- ستظهر بطاقات التحميل (skeleton) هنا برمجياً إلى حين جلب البيانات -->
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>عن شركة الماس</h3>
+                <p id="footerAboutText">متجركم الموثوق في قلعة صالح، ميسان لتجارة وصيانة ملحقات الهواتف.</p>
+            </div>
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="prices.html">أسعار التصليح</a></li>
+                    <li><a href="repair.html">متابعة التصليح</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>أوقات الدوام</h3>
+                <p id="footerWorkingHours"></p>
+                <span id="storeStatusBadge" class="status-badge">جاري التحقق...</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- أزرار الواتساب والاتصال العائمة -->
+    <div class="floating-actions">
+        <a href="#" id="floatingWhatsApp" class="float-btn whatsapp-float" aria-label="واتساب"></a>
+        <a href="tel:" id="floatingCall" class="float-btn call-float" aria-label="اتصال"></a>
+    </div>
+
+    <!-- ملفات الإعدادات والمنطق البرمجي -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
